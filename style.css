@@ -1,0 +1,146 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.dark-bg {
+    background-color: #004c4c;
+    color: #fff;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+
+h2 {
+    font-size: 2em;
+    margin-bottom: 1em;
+    color: #004c4c;
+}
+.dark-bg h2 {
+    color: #fff;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    margin-top: 15px;
+}
+
+.primary-btn {
+    background-color: #ff6f61;
+    color: #fff;
+    border: 2px solid #ff6f61;
+}
+.primary-btn:hover {
+    background-color: #e55a4f;
+}
+
+.secondary-btn {
+    background-color: transparent;
+    color: #ff6f61;
+    border: 2px solid #ff6f61;
+}
+.secondary-btn:hover {
+    background-color: #ff6f61;
+    color: #fff;
+}
+
+
+.hero {
+    background: #00796b;
+    color: #fff;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 25px;
+}
+
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.step-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.step-card .icon {
+    font-size: 2.5em;
+    display: block;
+    margin-bottom: 15px;
+}
+
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skills-list li {
+    background: #00a090;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+
+.cta-block {
+    padding: 40px;
+    background-color: #e0f7fa;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: #222;
+    color: #aaa;
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+footer a {
+    color: #aaa;
+    text-decoration: none;
+    margin-left: 15px;
+}
